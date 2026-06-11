@@ -1,0 +1,2 @@
+Advanced Cryptography Week 4 File Encryption Test.
+This file will be encrypted using AES.
